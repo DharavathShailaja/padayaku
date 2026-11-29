@@ -1,0 +1,139 @@
+
+/* Complaint form readability and spacing fixes */
+
+.complaint-form-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.form-heading h2 {
+  font-size: 25px;
+  line-height: 1.4;
+}
+
+.bin-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.bin-details {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.complaint-form {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  min-width: 0;
+}
+
+.field-group > label {
+  display: block;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.complaint-form select,
+.complaint-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  border: 1px solid #dce7de;
+  border-radius: 12px;
+  background-color: #fbfdfb;
+  color: #294535;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.complaint-form select {
+  min-height: 52px;
+}
+
+.complaint-form textarea {
+  min-height: 125px;
+}
+
+.photo-upload {
+  width: 100%;
+  min-width: 0;
+  min-height: 80px;
+  flex-wrap: wrap;
+}
+
+.upload-text {
+  flex: 1 1 130px;
+}
+
+.upload-action {
+  margin-left: auto;
+}
+
+.complaint-submit {
+  min-height: 55px;
+  margin-top: 2px;
+  padding: 15px 20px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.privacy-note {
+  margin-top: -7px;
+  line-height: 1.8;
+}
+
+.complaint-alert {
+  overflow-wrap: anywhere;
+  line-height: 1.7;
+}
+
+@media (max-width: 520px) {
+  .complaint-form-card {
+    padding: 20px 16px;
+  }
+
+  .form-heading h2 {
+    font-size: 21px;
+  }
+
+  .complaint-form {
+    gap: 21px;
+  }
+
+  .field-group > label {
+    font-size: 13px;
+  }
+
+  .complaint-form select,
+  .complaint-form textarea {
+    font-size: 14px;
+  }
+
+  .complaint-submit {
+    min-height: 52px;
+    font-size: 14px;
+  }
+}

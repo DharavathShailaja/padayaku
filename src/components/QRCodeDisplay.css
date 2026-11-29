@@ -1,0 +1,60 @@
+.qr-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: fit-content;
+    margin: 10px auto;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.qr-container h3 {
+    font-size: 16px;
+    color: #333333;
+    margin: 0;
+}
+
+.qr-dustbin-code {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+    margin: 0;
+}
+
+.qr-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%;
+}
+
+.qr-buttons button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.qr-download-btn {
+    background-color: #198754;
+}
+
+.qr-download-btn:hover {
+    background-color: #146c43;
+}
+
+.qr-print-btn {
+    background-color: #0d6efd;
+}
+
+.qr-print-btn:hover {
+    background-color: #0a58ca;
+}

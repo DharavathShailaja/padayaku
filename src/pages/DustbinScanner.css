@@ -1,0 +1,495 @@
+.ds-page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  color: #1e293b;
+}
+
+/* SmartBin Branding */
+
+.ds-brand {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ds-logo {
+  width: 52px;
+  height: 52px;
+  background: #15803d;
+  color: #fff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+}
+
+.ds-brand-text h2 {
+  color: #14532d;
+  margin: 0;
+  font-size: 23px;
+}
+
+.ds-brand-text span {
+  color: #64748b;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+/* Header */
+
+.ds-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.ds-header h1 {
+  color: #14532d;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.ds-header p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* Main Cards */
+
+.ds-card,
+.ds-form-card {
+  max-width: 750px;
+  margin: auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+  box-sizing: border-box;
+}
+
+.ds-card {
+  max-width: 600px;
+  text-align: center;
+}
+
+.ds-main-icon {
+  font-size: 48px;
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+.ds-card h2,
+.ds-section-title {
+  color: #14532d;
+}
+
+.ds-card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+/* QR Scanner and QR Upload */
+
+.ds-entry-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+  width: 100%;
+}
+
+.ds-entry-actions button {
+  width: 100%;
+  min-height: 52px;
+}
+
+.ds-entry-actions button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.ds-qr-file-reader {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+}
+
+/* QR Scanner */
+
+.ds-qr-reader {
+  width: 100%;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+#qr-reader {
+  border: 1px solid #bbf7d0 !important;
+  border-radius: 12px;
+  padding: 8px !important;
+}
+
+#qr-reader button {
+  background: #15803d !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 10px 15px !important;
+  border-radius: 7px !important;
+  cursor: pointer;
+}
+
+#qr-reader select {
+  padding: 9px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  max-width: 100%;
+}
+
+#qr-reader video {
+  border-radius: 10px;
+}
+
+.ds-scanning-text {
+  color: #15803d !important;
+  font-weight: bold;
+}
+
+.ds-loading {
+  color: #2563eb;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+/* Buttons */
+
+.ds-primary-btn {
+  background: #15803d;
+  color: #fff;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.ds-primary-btn:hover,
+.ds-submit-btn:hover {
+  background: #166534;
+  transform: translateY(-1px);
+}
+
+.ds-secondary-btn {
+  background: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.ds-secondary-btn:hover {
+  background: #cbd5e1;
+}
+
+/* QR Success Message */
+
+.ds-success {
+  background: #dcfce7;
+  color: #166534;
+  padding: 13px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Dustbin Details */
+
+.ds-section-title {
+  font-size: 22px;
+  margin: 22px 0;
+}
+
+.ds-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin: 20px 0 35px;
+}
+
+.ds-detail {
+  background: #f0fdf4;
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  overflow-wrap: anywhere;
+}
+
+.ds-detail span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.ds-detail strong {
+  color: #14532d;
+  font-size: 16px;
+}
+
+/* Complaint Form */
+
+.ds-label {
+  display: block;
+  color: #334155;
+  font-weight: bold;
+  margin: 17px 0 8px;
+  font-size: 14px;
+}
+
+.ds-input,
+.ds-textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.ds-input:focus,
+.ds-textarea:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
+}
+
+.ds-input[readonly] {
+  background: #f0fdf4;
+  color: #14532d;
+  font-weight: bold;
+}
+
+.ds-textarea {
+  min-height: 115px;
+  resize: vertical;
+}
+
+/* Photo Capture and Upload */
+
+.ds-photo-heading {
+  color: #14532d;
+  margin-top: 30px;
+  font-size: 18px;
+}
+
+.ds-photo-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px 0 20px;
+}
+
+.ds-hidden-input {
+  display: none;
+}
+
+/* Camera */
+
+.ds-camera-box {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.ds-video {
+  width: 100%;
+  max-height: 400px;
+  background: #111827;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.ds-camera-box button {
+  margin: 5px;
+}
+
+/* Photo Preview */
+
+.ds-preview-box {
+  background: #f8fafc;
+  padding: 18px;
+  border-radius: 12px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.ds-preview-box h3 {
+  color: #14532d;
+}
+
+.ds-preview-image {
+  display: block;
+  width: 100%;
+  max-width: 350px;
+  max-height: 300px;
+  object-fit: contain;
+  margin: 15px auto;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+
+.ds-remove-btn {
+  color: #dc2626;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px;
+}
+
+/* Submit Button */
+
+.ds-submit-btn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 16px;
+  background: #15803d;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.ds-submit-btn:hover {
+  background: #166534;
+}
+
+.ds-submit-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Error Message */
+
+.ds-error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 13px;
+  border-radius: 8px;
+  margin-top: 15px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.ds-error button {
+  display: block;
+  margin: 12px auto 0;
+}
+
+/* Success Message */
+
+.ds-success-box {
+  margin-top: 25px;
+  padding: 30px 20px;
+  border-radius: 12px;
+  background: #f0fdf4;
+  color: #166534;
+  text-align: center;
+}
+
+.ds-success-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #16a34a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  font-size: 30px;
+}
+
+.ds-success-box p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.ds-pending {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin: 10px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.ds-success-box button {
+  display: block;
+  margin: 20px auto 0;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .ds-page {
+    padding: 18px 12px;
+  }
+
+  .ds-brand {
+    margin-bottom: 22px;
+  }
+
+  .ds-card,
+  .ds-form-card {
+    padding: 18px;
+  }
+
+  .ds-header h1 {
+    font-size: 24px;
+  }
+
+  .ds-photo-buttons {
+    flex-direction: column;
+  }
+
+  .ds-photo-buttons button {
+    width: 100%;
+  }
+
+  .ds-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .ds-entry-actions {
+    grid-template-columns: 1fr;
+  }
+}
